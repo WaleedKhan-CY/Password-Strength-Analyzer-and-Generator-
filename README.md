@@ -71,15 +71,6 @@ To run the console version:
 java -cp out strengthlevel.Main --console
 ```
 
-## Group Members
-
-| Name | Roll Number |
-|---|---|
-| Waleed Khan | 26SP-006-CY |
-| M. Zaid Khan | 26SP-016-CY |
-| Ahsan Ali | 26SP-008-CY |
-| M. Ahmed Hussain | 26SP-017-CY |
-| M. Umer Rahimtoola | 25SP-003-AI |
 
 ## Project Purpose
 
